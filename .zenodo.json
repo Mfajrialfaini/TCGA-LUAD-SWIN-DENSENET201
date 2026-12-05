@@ -4,8 +4,8 @@
   "description": "<p>Code and notebooks for predicting EGFR mutation status (Mutant vs Wildtype) from TCGA-LUAD whole slide images. Swin-T and DenseNet201 frozen feature extractors are compared with ABMIL and CLAM-SB aggregators in five test scenarios (aggregator, backbone, hyperparameters, computational efficiency, statistical significance). Includes preprocessing scripts (tissue detection, patch extraction, Macenko normalization), the evaluation notebook, and a Streamlit results dashboard.</p><p>Kode dan notebook untuk prediksi status mutasi EGFR dari WSI TCGA-LUAD dengan lima skenario pengujian.</p>",
   "creators": [
     {
-      "name": "GANTI-NAMA-BELAKANG, GANTI-NAMA-DEPAN",
-      "affiliation": "GANTI-AFILIASI",
+      "name": "Alfaini, Muhammad Fajri",
+      "affiliation": "Universitas Trunodjoyo Madura",
       "orcid": "0000-0000-0000-0000"
     }
   ],
