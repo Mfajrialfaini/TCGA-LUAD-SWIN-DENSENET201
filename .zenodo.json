@@ -1,0 +1,25 @@
+{
+  "title": "TCGA-LUAD-SWIN-DENSENET201: EGFR mutation prediction from TCGA-LUAD whole slide images with Swin Transformer, DenseNet201, ABMIL and CLAM-SB",
+  "upload_type": "software",
+  "description": "<p>Code and notebooks for predicting EGFR mutation status (Mutant vs Wildtype) from TCGA-LUAD whole slide images. Swin-T and DenseNet201 frozen feature extractors are compared with ABMIL and CLAM-SB aggregators in five test scenarios (aggregator, backbone, hyperparameters, computational efficiency, statistical significance). Includes preprocessing scripts (tissue detection, patch extraction, Macenko normalization), the evaluation notebook, and a Streamlit results dashboard.</p><p>Kode dan notebook untuk prediksi status mutasi EGFR dari WSI TCGA-LUAD dengan lima skenario pengujian.</p>",
+  "creators": [
+    {
+      "name": "GANTI-NAMA-BELAKANG, GANTI-NAMA-DEPAN",
+      "affiliation": "GANTI-AFILIASI",
+      "orcid": "0000-0000-0000-0000"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "ind",
+  "keywords": [
+    "computational pathology",
+    "whole slide image",
+    "EGFR",
+    "lung adenocarcinoma",
+    "TCGA-LUAD",
+    "Swin Transformer",
+    "DenseNet201",
+    "multiple instance learning"
+  ]
+}

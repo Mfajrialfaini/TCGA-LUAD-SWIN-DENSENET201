@@ -1,0 +1,19 @@
+# Versi tidak dipinkan. Untuk reprodusibilitas penuh, jalankan `pip freeze` di lingkungan eksperimen
+# lalu ganti isi berkas ini dengan versi yang sebenarnya dipakai.
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+matplotlib
+seaborn
+opencv-python-headless
+openslide-python      # butuh pustaka sistem: apt-get install openslide-tools
+h5py
+torch
+torchvision
+timm
+tqdm
+openpyxl
+psutil
+requests

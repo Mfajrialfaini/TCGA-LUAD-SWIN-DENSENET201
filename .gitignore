@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Data besar (jangan di-commit; unduh dari GDC / simpan di Drive)
+*.svs
+*.h5
+*.pt
+*.pth
+*.pkl
+*.zip
+WSI/
+Patches/
+Patches_Macenko*/
+Tissue_Detection/
+Fitur_*/
+Features_*/
+checkpoints/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

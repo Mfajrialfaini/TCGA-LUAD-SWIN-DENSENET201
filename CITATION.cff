@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Jika Anda memakai kode ini, mohon kutip sebagai berikut."
+title: "TCGA-LUAD-SWIN-DENSENET201: Prediksi mutasi EGFR dari WSI TCGA-LUAD dengan Swin Transformer, DenseNet201, ABMIL, dan CLAM-SB"
+type: software
+version: "1.0.0"
+date-released: "2026-12-05"
+license: MIT
+repository-code: "https://github.com/Mfajrialfaini/TCGA-LUAD-SWIN-DENSENET201"
+authors:
+  - family-names: "GANTI-NAMA-BELAKANG"
+    given-names: "GANTI-NAMA-DEPAN"
+    affiliation: "GANTI-AFILIASI"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+keywords:
+  - computational pathology
+  - whole slide image
+  - EGFR
+  - lung adenocarcinoma
+  - TCGA-LUAD
+  - Swin Transformer
+  - DenseNet201
+  - multiple instance learning
+abstract: "Kode dan notebook untuk prediksi status mutasi EGFR (Mutant vs Wildtype) dari whole slide image TCGA-LUAD, membandingkan Swin-T dan DenseNet201 sebagai pengekstraksi fitur dengan agregator MIL ABMIL dan CLAM-SB pada lima skenario pengujian."
