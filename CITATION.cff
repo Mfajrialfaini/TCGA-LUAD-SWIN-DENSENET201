@@ -7,10 +7,14 @@ date-released: "2026-12-05"
 license: MIT
 repository-code: "https://github.com/Mfajrialfaini/TCGA-LUAD-SWIN-DENSENET201"
 authors:
-  - family-names: "GANTI-NAMA-BELAKANG"
-    given-names: "GANTI-NAMA-DEPAN"
-    affiliation: "GANTI-AFILIASI"
+  - family-names: "Alfaini"
+    given-names: "Muhammad Fajri"
+    affiliation: "Universitas Trunodjoyo Madura"
     orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: Setiawan
+    given-names: Wahyudi
+    affiliation: "Department of Information Systems, Faculty of Engineering, Universitas Trunojoyo Madura"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"  
 keywords:
   - computational pathology
   - whole slide image
@@ -21,3 +25,5 @@ keywords:
   - DenseNet201
   - multiple instance learning
 abstract: "Kode dan notebook untuk prediksi status mutasi EGFR (Mutant vs Wildtype) dari whole slide image TCGA-LUAD, membandingkan Swin-T dan DenseNet201 sebagai pengekstraksi fitur dengan agregator MIL ABMIL dan CLAM-SB pada lima skenario pengujian."
+
+# repository-code: "https://github.com/Mfajrialfaini/TCGA-LUAD-SWIN-DENSENET201.git"
